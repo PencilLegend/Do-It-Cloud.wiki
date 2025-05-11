@@ -8,6 +8,6 @@ hopefully coming at some point in the near future:
 
 -download center either for any file, or for important documents, scripts and such. maby making it possible to directly load scripts from the site when working on linux machines in your network (or in general if you plan to actually host it to the internet)
 
--more options like deleting files and folders directly on the site
+-more options like deleting files and folders directly on the site *deleting files is possible now*
 
 -adding the option to choose from different designs (dark, light, and other themes like space or something like that) or changing the look in general
